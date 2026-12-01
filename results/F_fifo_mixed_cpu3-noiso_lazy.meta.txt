@@ -1,0 +1,25 @@
+date: 2026-12-01T00:27:59+01:00
+scenario: F
+policy: fifo
+load: mixed
+variant: cpu3-noiso
+duration_s: 1200
+interval_us: 1000
+hist_max_us: 1000
+rt_prio: 80
+cpu: 3
+kernel: 7.2.11-200.fc44.x86_64
+uname: Linux Laptok 7.2.11-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Oct 15 15:58:58 UTC 2026 x86_64 GNU/Linux
+cmdline: BOOT_IMAGE=(hd0,gpt2)/vmlinuz-7.2.11-200.fc44.x86_64 root=UUID=b0494ea8-ef82-4974-acec-66455121a1b6 ro rootflags=subvol=root rhgb quiet rd.driver.blacklist=nouveau,nova_core modprobe.blacklist=nouveau,nova_core
+preempt_model: lazy
+lockdown: integrity
+isolated_cpus: 
+cpu_model: 12th Gen Intel(R) Core(TM) i7-12650H
+cpus_online: 16
+governor: performance
+power_profile: n/a
+ac_online: 1
+irqbalance: inactive
+sched_rt_runtime_us: 1000000
+rt_tests: rt-tests-5.0.10-1.fc44.noarch
+stress_ng: stress-ng, version 0.22.02 (gcc 16.2.1, x86_64 Linux 7.2.11-200.fc44.x86_64)

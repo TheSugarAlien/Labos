@@ -1,0 +1,4 @@
+# Duże pliki binarne ze śledzenia – w repozytorium zostają ich tekstowe eksporty
+results/**/perf.data*
+results/**/trace.dat
+__pycache__/

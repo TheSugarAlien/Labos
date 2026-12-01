@@ -1,0 +1,44 @@
+  Saving trace to timerlat_trace.txt
+                                     Timer Latency                                                                                       
+  0 00:00:01   |          IRQ Timer Latency (us)        |         Thread Timer Latency (us)      |    Ret user Timer Latency (us)
+CPU COUNT      |      cur       min       avg       max |      cur       min       avg       max |      cur       min       avg       max
+  0 #60        |        0         0         0         0 |        4         3         4         9 |        5         4         5        10
+  1 #60        |        1         0         1        49 |        4         3         5        52 |        6         4         7        53
+  2 #60        |        0         0         0         1 |        4         3         4        12 |        6         4         6        15
+  3 #59        |        0         0         0         0 |        4         3         4         8 |        6         4         6        11
+  4 #60        |        0         0         0         0 |        4         3         3         5 |        5         4         5         8
+  5 #60        |        0         0         0         0 |        4         3         3         5 |        6         4         5         7
+  6 #60        |        0         0         0         0 |        4         3         4         8 |        5         5         6        11
+  7 #60        |        0         0         0         0 |        4         3         4        11 |        5         4         5        12
+  8 #60        |      111         0         1       111 |        3         3         4        12 |        5         5         6        16
+  9 #59        |        0         0         0         0 |        4         3         4         9 |        6         4         6        12
+ 10 #60        |        0         0         0         1 |        4         3         4         7 |        6         4         5        11
+ 11 #60        |        0         0         0         0 |        3         3         3         5 |        5         4         5         9
+ 12 #60        |        0         0         0         1 |        5         4         6        15 |        8         7         9        19
+ 13 #59        |        0         0         0         2 |        7         5         8        18 |        9         7        11        21
+ 14 #59        |        0         0         0         1 |        5         4         6        13 |        7         6         8        17
+ 15 #60        |        0         0         0         0 |        5         5         6        12 |        8         7         9        17
+---------------|----------------------------------------|----------------------------------------|---------------------------------------
+ALL #956    e0 |                  0         0       111 |                  3         4        52 |                  4         6        53
+timerlat hit stop tracing
+## CPU 8 hit stop tracing, analyzing it ##
+  IRQ handler delay:                                         0.00 us (0.00 %)
+  IRQ latency:                                             111.44 us
+  Blocking thread:
+                   stress-ng-cpu:2370     
+    Blocking thread stack trace
+                -> timerlat_irq
+                -> __hrtimer_run_queues
+                -> hrtimer_interrupt
+                -> __sysvec_apic_timer_interrupt
+                -> sysvec_apic_timer_interrupt
+                -> asm_sysvec_apic_timer_interrupt
+                -> _raw_spin_unlock_irqrestore
+                -> i915_reg_read_ioctl
+                -> drm_ioctl_kernel
+                -> drm_ioctl
+                -> __x64_sys_ioctl
+                -> do_syscall_64
+                -> entry_SYSCALL_64_after_hwframe
+------------------------------------------------------------------------
+     IRQ latency:                                          111.44 us (100%)

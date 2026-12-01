@@ -1,0 +1,3 @@
+    TID CLS RTPRIO PSR COMMAND
+   5813  TS      -   3 cyclictest
+   5816  FF     80   3 cyclictest

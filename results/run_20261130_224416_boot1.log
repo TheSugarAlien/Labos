@@ -1,0 +1,58 @@
+[22:44:16] Start: boot1 | model wywłaszczania: lazy | wyniki: /home/TheSugarAlien/Desktop/rt-latency/results
+[22:44:16] irqbalance zatrzymany na czas pomiarów
+[22:44:16] === A_other_none_lazy (10 min 0 s) ===
+[22:44:16] cyclictest -m -i 1000 -h 1000 -D 600 -q -t -a --json=/home/TheSugarAlien/Desktop/rt-latency/results/A_other_none_lazy.json
+[22:54:16]   # Min Latencies: 00004 00004 00004 00005 00004 00051 00002 00051 00008 00013 00010 00051 00005 00009 00008 00030
+[22:54:16]   # Avg Latencies: 00050 00044 00050 00050 00051 00051 00051 00051 00051 00051 00050 00051 00051 00051 00051 00042
+[22:54:16]   # Max Latencies: 01134 01494 00332 01632 02860 02770 02709 02225 01599 00907 00892 02859 00260 00117 00109 00136
+[22:54:16]   # Histogram Overflows: 00001 00001 00000 00002 00011 00003 00006 00001 00021 00000 00000 00001 00000 00000 00000 00000
+[22:54:16] Przerwa 30 s
+[22:54:46] === A_fifo_none_lazy (10 min 0 s) ===
+[22:54:46] cyclictest -m -i 1000 -h 1000 -D 600 -q -t -a -p 80 --json=/home/TheSugarAlien/Desktop/rt-latency/results/A_fifo_none_lazy.json
+[23:04:46]   # Min Latencies: 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001
+[23:04:46]   # Avg Latencies: 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001
+[23:04:46]   # Max Latencies: 00008 00006 00090 00009 00022 00008 00131 00017 01341 01443 00035 00177 00010 00027 00010 00009
+[23:04:46]   # Histogram Overflows: 00000 00000 00000 00000 00000 00000 00000 00000 00006 00006 00000 00000 00000 00000 00000 00000
+[23:04:46] Przerwa 30 s
+[23:05:16] === B_other_mixed_lazy (20 min 0 s) ===
+[23:05:16] Obciążenie 'mixed': stress-ng --cpu 0 --vm 2 --vm-bytes 25% --io 2 (PID 5041), rozgrzewka 10 s
+[23:05:26] cyclictest -m -i 1000 -h 1000 -D 1200 -q -t -a --json=/home/TheSugarAlien/Desktop/rt-latency/results/B_other_mixed_lazy.json
+[23:25:27]   # Min Latencies: 00003 00000 00000 00000 00000 00000 00000 00000 00000 00003 00000 00000 00000 00000 00001 00000
+[23:25:27]   # Avg Latencies: 00062 00064 00032 00061 00055 00059 00061 00062 00064 00061 00065 00059 00069 00066 00061 00064
+[23:25:27]   # Max Latencies: 26290 20746 31035 16383 09080 10217 13846 05126 13933 04614 12593 04772 05922 05191 06279 04770
+[23:25:27]   # Histogram Overflows: 00977 02884 05924 03286 04351 01209 01179 02976 01148 00894 02491 01190 03469 02034 01569 01804
+[23:25:27] Przerwa 30 s
+[23:25:57] === B_fifo_mixed_lazy (20 min 0 s) ===
+[23:25:57] Obciążenie 'mixed': stress-ng --cpu 0 --vm 2 --vm-bytes 25% --io 2 (PID 5238), rozgrzewka 10 s
+[23:26:07] cyclictest -m -i 1000 -h 1000 -D 1200 -q -t -a -p 80 --json=/home/TheSugarAlien/Desktop/rt-latency/results/B_fifo_mixed_lazy.json
+[23:46:08]   # Min Latencies: 00001 00001 00002 00001 00001 00001 00001 00002 00002 00002 00001 00002 00002 00002 00002 00002
+[23:46:08]   # Avg Latencies: 00003 00002 00003 00002 00002 00002 00003 00003 00003 00003 00002 00003 00004 00003 00003 00003
+[23:46:08]   # Max Latencies: 00227 00148 01457 01403 01241 01347 00395 00209 01241 01267 00145 00240 01242 01347 01325 01050
+[23:46:08]   # Histogram Overflows: 00000 00000 00002 00003 00001 00002 00000 00000 00003 00003 00000 00000 00001 00001 00002 00001
+[23:46:08] Przerwa 30 s
+[23:46:38] === C_fifo_cpu_lazy (20 min 0 s) ===
+[23:46:38] Obciążenie 'cpu': stress-ng --cpu 0 (PID 5416), rozgrzewka 10 s
+[23:46:48] cyclictest -m -i 1000 -h 1000 -D 1200 -q -t -a -p 80 --json=/home/TheSugarAlien/Desktop/rt-latency/results/C_fifo_cpu_lazy.json
+[00:06:48]   # Min Latencies: 00001 00001 00001 00002 00001 00001 00001 00001 00002 00001 00001 00001 00002 00002 00002 00002
+[00:06:48]   # Avg Latencies: 00002 00002 00002 00002 00002 00002 00002 00002 00002 00002 00002 00002 00003 00003 00003 00003
+[00:06:48]   # Max Latencies: 00215 00046 00224 00892 01451 01462 00055 00241 00019 00112 00180 00073 01471 01363 01228 01342
+[00:06:48]   # Histogram Overflows: 00000 00000 00000 00000 00008 00005 00000 00000 00000 00000 00000 00000 00004 00004 00004 00003
+[00:06:48] Przerwa 30 s
+[00:07:18] === C_fifo_io_lazy (20 min 0 s) ===
+[00:07:18] Obciążenie 'io': stress-ng --vm 2 --vm-bytes 25% --io 2 (PID 5592), rozgrzewka 10 s
+[00:07:28] cyclictest -m -i 1000 -h 1000 -D 1200 -q -t -a -p 80 --json=/home/TheSugarAlien/Desktop/rt-latency/results/C_fifo_io_lazy.json
+[00:27:29]   # Min Latencies: 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001 00001
+[00:27:29]   # Avg Latencies: 00001 00001 00001 00001 00002 00002 00002 00002 00001 00001 00001 00001 00002 00002 00001 00001
+[00:27:29]   # Max Latencies: 00112 00227 00205 00130 01467 01384 00260 00287 00114 00217 00111 00100 00105 00106 00104 00103
+[00:27:29]   # Histogram Overflows: 00000 00000 00000 00000 00007 00007 00000 00000 00000 00000 00000 00000 00000 00000 00000 00000
+[00:27:29] Przerwa 30 s
+[00:27:59] === F_fifo_mixed_cpu3-noiso_lazy (20 min 0 s) ===
+[00:27:59] Obciążenie 'mixed': stress-ng --cpu 0 --vm 2 --vm-bytes 25% --io 2 (PID 5766), rozgrzewka 10 s
+[00:28:09] cyclictest -m -i 1000 -h 1000 -D 1200 -q -t1 -a3 -p 80 --json=/home/TheSugarAlien/Desktop/rt-latency/results/F_fifo_mixed_cpu3-noiso_lazy.json
+[00:48:15]   # Min Latencies: 00001
+[00:48:15]   # Avg Latencies: 00003
+[00:48:15]   # Max Latencies: 00526
+[00:48:15]   # Histogram Overflows: 00000
+[00:48:15] Przerwa 30 s
+[00:48:45] Uruchomienie 1 zakończone. Dalej: diagnose, potem sudo ./scripts/boot.sh model <drugi model> i restart.
+[00:48:45] irqbalance uruchomiony ponownie

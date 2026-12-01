@@ -1,0 +1,17 @@
+# /dev/cpu_dma_latency set to 0us
+T: 0 ( 6983) P:80 I:1000 C:  14998 Min:      1 Act:    2 Avg:    3 Max:     159
+T: 1 ( 6984) P:80 I:1500 C:   9999 Min:      1 Act:    2 Avg:    4 Max:     202
+T: 2 ( 6985) P:80 I:2000 C:   7500 Min:      2 Act:    4 Avg:    3 Max:     147
+T: 3 ( 6986) P:80 I:2500 C:   6000 Min:      2 Act:    4 Avg:    3 Max:     123
+T: 4 ( 6987) P:80 I:3000 C:   5000 Min:      1 Act:    4 Avg:    3 Max:     615
+T: 5 ( 6988) P:80 I:3500 C:   4286 Min:      2 Act:    4 Avg:    3 Max:     163
+T: 6 ( 6989) P:80 I:4000 C:   3750 Min:      2 Act:    3 Avg:    4 Max:      89
+T: 7 ( 6990) P:80 I:4500 C:   3334 Min:      2 Act:    3 Avg:    4 Max:     144
+T: 8 ( 6991) P:80 I:5000 C:   3000 Min:      2 Act:    3 Avg:    4 Max:     695
+T: 9 ( 6992) P:80 I:5500 C:   2727 Min:      2 Act:    3 Avg:    4 Max:     162
+T:10 ( 6993) P:80 I:6000 C:   2500 Min:      2 Act:    2 Avg:    3 Max:      26
+T:11 ( 6994) P:80 I:6500 C:   2308 Min:      2 Act:    3 Avg:    3 Max:      14
+T:12 ( 6995) P:80 I:7000 C:   2143 Min:      3 Act:    4 Avg:    6 Max:      63
+T:13 ( 6996) P:80 I:7500 C:   2000 Min:      3 Act:    4 Avg:    7 Max:      27
+T:14 ( 6997) P:80 I:8000 C:   1875 Min:      3 Act:    4 Avg:    6 Max:      18
+T:15 ( 6998) P:80 I:8500 C:   1765 Min:      3 Act:    5 Avg:    6 Max:      14
